@@ -7,7 +7,7 @@ export const connectDatabase = async (): Promise<void> => {
 
     await mongoose.connect(mongoUri);
 
-    logger.info('✅ Connected to MongoDB successfully');
+    logger.info(' Connected to MongoDB successfully');
 
     mongoose.connection.on('error', (error) => {
       logger.error('MongoDB connection error:', error);
